@@ -26,6 +26,20 @@ answers with source citations.
 - FastAPI
 - Streamlit
 
-## Project Status
+## 📚 Initial Knowledge Base
 
-Day 1 - Project foundation created.
+### ESP8266 Technical Documentation
+
+**Source:** Espressif Systems
+
+Official documentation used as the initial
+technical reference for DocuMind.
+
+- [ESP8266 RTOS SDK Documentation](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/)
+
+**Purpose:**
+- Understand ESP8266 architecture.
+- Explore technical documentation.
+- Prepare source material for RAG implementation.
+
+**Status:** Reference source identified.
